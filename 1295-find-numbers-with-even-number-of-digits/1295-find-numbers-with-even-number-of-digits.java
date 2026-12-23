@@ -12,13 +12,14 @@ class Solution {
         return numOfDigits %2 == 0;
     }
     public static int digits(int num){
-        int count = 0;
-        if(num == 0) return 1;
+        // int count = 0;
+        
         if(num < 0) num = num*(-1);
-        while(num>0){
-            count ++;
-            num /=10;
-        }
-        return count;
+        // if(num == 0) return 1;
+        // while(num>0){
+        //     count ++;
+        //     num /=10;
+        // }
+        return (int) (Math.log10(num))+1;
     }
 }
